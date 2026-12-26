@@ -6,6 +6,11 @@ uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Security
+
+- Build with Go 1.26.12 (was 1.26.11), which fixes five vulnerabilities in the standard library
+  (`net/http`, `mime/multipart`), and update the Go modules.
+
 ### Added
 
 - **Extreme EXOS** (Switch Engine), tested with an X440-G2: LLDP neighbors are assigned to their
