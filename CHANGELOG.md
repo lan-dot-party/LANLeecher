@@ -17,6 +17,10 @@ uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   port (EXOS calls port `1:48` just `48` in LLDP), and the network map knows load-sharing groups
   (`extremePortLoadshare2Table`).
 
+### Changed
+
+- Container image based on Alpine 3.25 (was 3.24).
+
 ### Fixed
 
 - **LLDP:** when two interfaces share a name, the local port is now always chosen the same way
